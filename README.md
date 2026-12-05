@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date : 25/11/26
+## Date : 24/9/26
 
 ## AIM: 
 
@@ -108,7 +108,7 @@ Output:
 
 <img width="1917" height="1078" alt="Screenshot 2026-11-25 234823" src="https://github.com/user-attachments/assets/d93c2db1-dda8-43d0-a22a-fd3a6fc11609" />
 
-<img width="1080" height="757" alt="Screenshot 2026-11-28 143947" src="https://github.com/user-attachments/assets/c0585777-b757-46c4-b376-4c658d3a34aa" />
+<img width="933" height="662" alt="Screenshot 2026-12-05 191504" src="https://github.com/user-attachments/assets/521553c8-98dc-4504-997a-970c44ebb93e" />
 
 
 ## RESULT: 
